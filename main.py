@@ -9,7 +9,6 @@ Ausfuehrung:
     python main.py --dry-run        (simuliert Odds, API-Football-Key noetig)
     python main.py --stake 50       (Beispielrechnung mit 50 EUR Einsatz)
 """
-
 import sys
 import argparse
 import io

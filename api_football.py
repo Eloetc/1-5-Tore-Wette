@@ -22,7 +22,6 @@ def _get(endpoint: str, params: dict | None = None) -> dict:
     resp.raise_for_status()
     return resp.json()
 
-
 # ---------------------------------------------------------------------------
 # Heutige Fixtures
 # ---------------------------------------------------------------------------

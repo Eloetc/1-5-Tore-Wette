@@ -3,6 +3,7 @@
 # KONFIGURATION
 # ==============================================================================
 
+
 # --- football-data.org ---
 # Kostenloser Plan: aktuelle Saisons, Top-5-Ligen + mehr
 # Registrierung: https://www.football-data.org/client/register

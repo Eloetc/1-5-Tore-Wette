@@ -21,7 +21,6 @@ SPORT_KEYS = {
 
 GERMAN_BOOKMAKERS = ["bet365", "unibet", "bwin", "williamhill", "pinnacle"]
 
-
 def _get(endpoint: str, params: dict) -> dict | list:
     params["apiKey"] = ODDS_API_KEY
     resp = requests.get(f"{BASE_URL}/{endpoint}", params=params, timeout=10)

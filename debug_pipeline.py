@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*- .
 """Testet ob Stats, H2H und Form korrekt geladen werden (z.B. Bayern = Team 5)."""
 import requests, sys, io
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")

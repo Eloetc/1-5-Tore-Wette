@@ -11,3 +11,4 @@ for f in data.get("response", []):
 for lid, name in sorted(leagues.items()):
     print(f"  {lid}: {name}")
 print(f"Gesamt: {len(data.get('response', []))} Spiele in {len(leagues)} Ligen")
+

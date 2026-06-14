@@ -13,7 +13,6 @@ from config import (
     TRUE_WIN_PROBABILITY,
 )
 
-
 def filter_season_avg(home_stats: dict, away_stats: dict) -> tuple[bool, str]:
     try:
         home_avg = float(home_stats["goals"]["for"]["average"]["total"])

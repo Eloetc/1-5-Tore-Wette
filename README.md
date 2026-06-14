@@ -64,7 +64,6 @@ Seit dem **Glücksspielstaatsvertrag 2021 (GlüStV 2021)** ist Sportwetten in De
 
 **Nicht in Deutschland zugelassen** (seit GlüStV 2021): Betfair Exchange, Pinnacle (kein deutsches Angebot).
 
-> **Dieses Tool ist ein Analyse-Assistent. Wetten sind mit finanziellem Risiko verbunden. Bitte nur bei lizenzierten Anbietern wetten und verantwortungsvoll spielen.**
 
 ---
 

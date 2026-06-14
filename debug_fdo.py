@@ -12,3 +12,4 @@ print(f"Status: {r.status_code}")
 if r.status_code == 200:
     for c in r.json().get("competitions", []):
         print(f"  {c['id']:5}  {c['code']:6}  {c['name']} ({c['area']['name']})")
+
